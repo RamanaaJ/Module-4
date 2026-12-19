@@ -25,9 +25,9 @@ print("Merged Dictionary:", merged_dict)
 ```
 
 ## Sample Output
-
+```
 Merged Dictionary: {'a': 1, 'b': 3, 'c': 4}
-
+```
 ## Result
 
 Thus, the Python program to merge two dictionaries using the \*\* unpacking operator was written, executed, and verified successfully.
