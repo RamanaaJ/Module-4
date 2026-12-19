@@ -28,10 +28,10 @@ obj.mech(radius)
 ```
 
 ## Sample Output
-
+```
 Enter the radius of the circle: 5
 Area of the circle: 78.54
-
+```
 ## Result
 
 Thus, the Python program to calculate the area of a circle using a class cse and method mech was written, executed, and verified successfully.
