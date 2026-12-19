@@ -24,9 +24,9 @@ except IndexError:
 ```
 
 ## Sample Output
-
+```
 You're out of list range
-
+```
 ## Result
 
 Thus, the Python program to handle an IndexError using a try-except block when accessing an out-of-range index was written, executed, and verified successfully.
